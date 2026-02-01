@@ -51,7 +51,7 @@
     "codemirror": "^6.0.2",
     "date-fns": "^4.1.0",
     "electron-log": "^5.4.3",
-    "preline": "^3.2.3",
+    "preline": "^4.0.1",
     "tailwindcss": "^4.1.16",
     "vue-codemirror": "^6.1.1",
     "vue-router": "^4.6.3"
